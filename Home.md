@@ -5,7 +5,7 @@ Browse by category below 👇
 
 
 
-## 📂 Categories
+### 📂 Categories
 
 - [🥘 Biryani Recipes](#-biryani-recipes)
 - [🍳 Breakfast Recipes](#-breakfast-recipes)
@@ -14,30 +14,34 @@ Browse by category below 👇
 - [🍨 Desserts](#-desserts)
 
 
+***
 
-## 🥘 Biryani Recipes
+
+
+
+### 🥘 Biryani Recipes
 - [Chicken 65 Biryani](https://github.com/biswajitsundara/Recipes/wiki/09-Chicken-65-Biryani)
 
 
 
-## 🍳 Breakfast Recipes
+### 🍳 Breakfast Recipes
 - [Masala Dosa](recipes/masala-dosa.md)
 - [Aloo Paratha](recipes/aloo-paratha.md)
 
 
 
-## 🥤 Drinks
+### 🥤 Drinks
 - [Masala Chai](recipes/masala-chai.md)
 - [Mango Lassi](recipes/mango-lassi.md)
 
 
 
-## 🍛 Main Course
+### 🍛 Main Course
 - [Butter Chicken](recipes/butter-chicken.md)
 - [Paneer Butter Masala](recipes/paneer-butter-masala.md)
 
 
 
-## 🍨 Desserts
+### 🍨 Desserts
 - [Gulab Jamun](recipes/gulab-jamun.md)
 - [Rasgulla](recipes/rasgulla.md)
