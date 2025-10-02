@@ -25,20 +25,22 @@ Browse by category below 👇
 
 
 ### 🍳 Breakfast Recipes
-- [Masala Dosa](recipes/masala-dosa.md)
-- [Aloo Paratha](recipes/aloo-paratha.md)
+- [Ragi Dosa](https://github.com/biswajitsundara/Recipes/wiki/06-Ragi-Dosa)
+- [Oats Khichdi](https://github.com/biswajitsundara/Recipes/wiki/07-Oats-Khichdi)
 
 
 
 ### 🥤 Drinks
-- [Masala Chai](recipes/masala-chai.md)
-- [Mango Lassi](recipes/mango-lassi.md)
+- [Early morning drink](https://github.com/biswajitsundara/Recipes/wiki/08-Early-Morning-Drink)
+- [Breakfast Smoothie](https://github.com/biswajitsundara/Recipes/wiki/05-Breakfast-Smoothie)
+- [Thandai](https://github.com/biswajitsundara/Recipes/wiki/03-Thandai)
 
 
 
 ### 🍛 Main Course
-- [Butter Chicken](recipes/butter-chicken.md)
-- [Paneer Butter Masala](recipes/paneer-butter-masala.md)
+- [Chicken Patiala](https://github.com/biswajitsundara/Recipes/wiki/02-Chicken-Patiala)
+- [Paneer Butter Masala](https://github.com/biswajitsundara/Recipes/wiki/01-Paneer-Butter-Masala)
+- [Chicken Makhni Handi](https://github.com/biswajitsundara/Recipes/wiki/04-Chicken-Makhni-Handi)
 
 
 
