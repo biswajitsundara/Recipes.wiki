@@ -16,8 +16,7 @@ Browse by category below 👇
 
 
 ## 🥘 Biryani Recipes
-- [Chicken 65 Biryani](recipes/chicken65-biryani.md)
-- [Hyderabadi Dum Biryani](recipes/hyderabadi-biryani.md)
+- [Chicken 65 Biryani](https://github.com/biswajitsundara/Recipes/wiki/09-Chicken-65-Biryani)
 
 
 
